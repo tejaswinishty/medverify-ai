@@ -1,0 +1,25 @@
+{
+  "name": "medverify-ai-healthcare-fraud",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "seed": "npm --prefix server run seed",
+    "test": "npm --prefix server test"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "jimp": "^1.6.0",
+    "jpeg-js": "^0.4.4",
+    "multer": "^1.4.5-lts.1",
+    "pngjs": "^7.0.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

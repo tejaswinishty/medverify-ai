@@ -1,0 +1,20 @@
+[
+  {
+    "id": "OFC-104",
+    "email": "officer@medverify.gov",
+    "badge": "MV-SIU-104",
+    "name": "Inspector Maya Lin",
+    "role": "Lead Fraud Investigator",
+    "department": "Healthcare Special Investigations Unit",
+    "passwordHash": "b7ddcd04c61eb11d85964ac73dfb1c7c:988dc2597e17db78afb18ab70aec8198bd554be228b11753c30b99b2851d9b459aabe195f1fe833babd1ec8e2a2dab77e922d26b278d6969cacb735fada9eaed"
+  },
+  {
+    "id": "OFC-209",
+    "email": "auditor@medverify.gov",
+    "badge": "MV-CMS-209",
+    "name": "Agent Marcus Reed",
+    "role": "Senior Claims Auditor",
+    "department": "CMS & Payer Compliance Division",
+    "passwordHash": "f8b2f20d1a629edcb608933c973ed4ab:5b64d21dfaacafb6d80247cd569636b0cb7115d7794672ff7926e0b8cc53132af23650ac8a5112c74bffe58abf1258be7851342b1c9adc81bbc4d70d6b1abff5"
+  }
+]

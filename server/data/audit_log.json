@@ -1,0 +1,42 @@
+[
+  {
+    "id": "LOG-MX3C7Q5M",
+    "timestamp": "2026-11-30T14:02:21.610Z",
+    "officerName": "Inspector Maya Lin",
+    "badge": "MV-SIU-104",
+    "action": "OFFICER_LOGIN",
+    "detail": "Authenticated session initiated from Officer Portal."
+  },
+  {
+    "id": "LOG-MX3C6Z7D",
+    "timestamp": "2026-11-30T14:01:46.681Z",
+    "officerName": "Inspector Maya Lin",
+    "badge": "MV-SIU-104",
+    "action": "SINGLE_ELA_SCAN",
+    "detail": "CASE-2026-3081 ELA scan (TAMPERED, score 96%, 8 zones)."
+  },
+  {
+    "id": "LOG-MX3C6O77",
+    "timestamp": "2026-11-30T14:01:32.419Z",
+    "officerName": "Inspector Maya Lin",
+    "badge": "MV-SIU-104",
+    "action": "PIXEL_DIFF_SCAN",
+    "detail": "CASE-2026-2316 scanned (TAMPERED, 2400 px diff, 5 regions)."
+  },
+  {
+    "id": "LOG-MX3C50UN",
+    "timestamp": "2026-11-30T14:00:15.503Z",
+    "officerName": "Inspector Maya Lin",
+    "badge": "MV-SIU-104",
+    "action": "OFFICER_LOGIN",
+    "detail": "Authenticated session initiated from Officer Portal."
+  },
+  {
+    "id": "LOG-001",
+    "timestamp": "2026-11-30T08:50:01.065Z",
+    "officerName": "Inspector Maya Lin",
+    "badge": "MV-SIU-104",
+    "action": "CASE_FLAGGED",
+    "detail": "Confirmed billing inflation on HC-INV-2026-0412 ($4,250 -> $14,250)."
+  }
+]

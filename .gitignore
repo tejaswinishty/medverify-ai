@@ -1,0 +1,13 @@
+node_modules/
+client/node_modules/
+server/node_modules/
+client/dist/
+server/uploads/orig-*
+server/uploads/suspect-*
+server/uploads/ela-*
+server/data/.auth_secret
+.DS_Store
+*.log
+.env
+.env.local
+.vercel
